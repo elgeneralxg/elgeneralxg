@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="https://github.com/elgeneralxg/elgeneralxg/blob/main/elgeneralxg_github_banner.png?raw=true" width="100%" />
-</div>
-
 
 
 <!-- PROFILE BANNER -->
