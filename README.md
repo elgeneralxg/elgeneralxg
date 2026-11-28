@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="banner.png" width="100%" />
+</div>
 
 <h1 align="center">Hey, I'm ELGENERAL 👋</h1>
 
