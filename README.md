@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner.png" width="100%" />
+  <img src="https://github.com/elgeneralxg/elgeneralxg/blob/main/elgeneralxg_github_banner.png?raw=true" width="100%" />
 </div>
 
 <h1 align="center">Hey, I'm ELGENERAL 👋</h1>
